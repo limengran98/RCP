@@ -1,0 +1,13 @@
+{
+  "cora": {"loader": "cora", "lsa_dim": 256, "hop_steps": 3, "dv_epochs": 120},
+  "citeseer": {"loader": "citeseer", "lsa_dim": 256, "hop_steps": 3, "dv_epochs": 120},
+  "pubmed": {"loader": "pubmed", "lsa_dim": 256, "hop_steps": 3, "dv_epochs": 120},
+  "wikics": {"loader": "wikics", "lsa_dim": 256, "hop_steps": 2, "dv_epochs": 120},
+  "amazon-computers": {"loader": "amac", "lsa_dim": 512, "hop_steps": 3, "dv_epochs": 140},
+  "amazon-photo": {"loader": "amap", "lsa_dim": 512, "hop_steps": 3, "dv_epochs": 140},
+  "amazon-ratings": {"loader": "amazon-ratings", "lsa_dim": 256, "hop_steps": 2, "dv_epochs": 100},
+  "chameleon": {"loader": "chameleon", "lsa_dim": 256, "hop_steps": 2, "dv_epochs": 100},
+  "squirrel": {"loader": "squirrel", "lsa_dim": 256, "hop_steps": 2, "dv_epochs": 100},
+  "flickr": {"loader": "flickr", "lsa_dim": 256, "hop_steps": 2, "dv_epochs": 40},
+  "ogbn-arxiv": {"loader": "ogbn-arxiv", "lsa_dim": 128, "hop_steps": 3, "dv_epochs": 50}
+}

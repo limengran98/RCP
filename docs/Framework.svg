@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">Reliability-Calibrated Propagation framework</title>
+  <desc id="desc">RCP calibrates structural messages with pseudo-missing nodes, aggregates protected recovery trajectories, corroborates recovery evidence, and deploys selected views.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eef5fb"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff1ff"/><stop offset="1" stop-color="#b9def6"/></linearGradient>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e1f3e8"/><stop offset="1" stop-color="#bbdfc7"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1cc"/><stop offset="1" stop-color="#f5d98c"/></linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eee5ff"/><stop offset="1" stop-color="#d3c0f4"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1e3a5f" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#274b70"/></marker>
+    <style>.title{font:700 29px Arial,sans-serif;fill:#17324d}.stage{font:700 21px Arial,sans-serif;fill:#17324d}.body{font:400 17px Arial,sans-serif;fill:#29445e}.math{font:600 20px Georgia,serif;fill:#17324d}.small{font:400 15px Arial,sans-serif;fill:#48657e}.arrow{stroke:#274b70;stroke-width:3;fill:none;marker-end:url(#arrow)}</style>
+  </defs>
+  <rect x="0" y="0" width="1400" height="760" rx="26" fill="url(#bg)"/>
+  <text x="700" y="55" text-anchor="middle" class="title">Reliability-Calibrated Propagation</text>
+  <text x="700" y="87" text-anchor="middle" class="small">From observed attributes to a deployable representation on feature-incomplete graphs</text>
+  <g filter="url(#shadow)">
+    <rect x="42" y="145" width="286" height="270" rx="22" fill="url(#blue)" stroke="#6baed6" stroke-width="2"/>
+    <rect x="370" y="145" width="286" height="270" rx="22" fill="url(#green)" stroke="#79b68c" stroke-width="2"/>
+    <rect x="698" y="145" width="286" height="270" rx="22" fill="url(#gold)" stroke="#d8aa45" stroke-width="2"/>
+    <rect x="1026" y="145" width="332" height="270" rx="22" fill="url(#purple)" stroke="#a586d2" stroke-width="2"/>
+  </g>
+  <text x="185" y="190" text-anchor="middle" class="stage">1  Message calibration</text><text x="185" y="225" text-anchor="middle" class="body">Pseudo-missing compatibility</text><text x="185" y="268" text-anchor="middle" class="math">sᵢⱼ  →  cᵢⱼ  →  ωᵢⱼ</text><text x="185" y="315" text-anchor="middle" class="body">Reliability-weighted graph</text><text x="185" y="346" text-anchor="middle" class="math">Pω = RowNorm(A ⊙ Ω + I)</text><text x="185" y="386" text-anchor="middle" class="small">Which structural messages are trusted?</text>
+  <text x="513" y="190" text-anchor="middle" class="stage">2  Protected recovery</text><text x="513" y="225" text-anchor="middle" class="body">Complementary trajectories</text><text x="513" y="268" text-anchor="middle" class="math">X̂ₜ  =  Rₜ(XA; G, Pω)</text><text x="513" y="315" text-anchor="middle" class="body">Recoverability-weighted aggregation</text><text x="513" y="346" text-anchor="middle" class="math">X̂RCP = Σₜ qₜ X̂ₜ</text><text x="513" y="386" text-anchor="middle" class="small">Which recovery dynamics are reliable?</text>
+  <text x="841" y="190" text-anchor="middle" class="stage">3  Evidence corroboration</text><text x="841" y="225" text-anchor="middle" class="body">Semantic, structural, residual views</text><text x="841" y="268" text-anchor="middle" class="math">Vₘ = Φₘ(X̂RCP, Pω, G)</text><text x="841" y="315" text-anchor="middle" class="body">Cross-view agreement</text><text x="841" y="346" text-anchor="middle" class="math">Zⱼ = Cⱼ(Uⱼ, Wⱼ; G)</text><text x="841" y="386" text-anchor="middle" class="small">Which evidence agrees across views?</text>
+  <text x="1192" y="190" text-anchor="middle" class="stage">4  Representation deployment</text><text x="1192" y="225" text-anchor="middle" class="body">Recoverability · geometry · rank</text><text x="1192" y="268" text-anchor="middle" class="math">s(v) = λf F̃ − λg D̃ + λq Q̃</text><text x="1192" y="315" text-anchor="middle" class="body">Retain and normalize selected views</text><text x="1192" y="346" text-anchor="middle" class="math">HRCP = ‖ᵥ∈S∪C  π̃ᵥ N(Vᵥ)</text><text x="1192" y="386" text-anchor="middle" class="small">What information is safe to deploy?</text>
+  <path d="M328 280 L365 280" class="arrow"/><path d="M656 280 L693 280" class="arrow"/><path d="M984 280 L1021 280" class="arrow"/>
+  <rect x="250" y="500" width="900" height="142" rx="24" fill="#ffffff" stroke="#91aac0" stroke-width="2" filter="url(#shadow)"/>
+  <text x="700" y="545" text-anchor="middle" class="stage">Two outputs, one reliability principle</text><text x="700" y="584" text-anchor="middle" class="math">Recovered state  X̂RCP  →  fidelity diagnostics</text><text x="700" y="618" text-anchor="middle" class="math">Deployment representation  HRCP  →  downstream utility</text>
+  <path d="M513 415 L513 480" class="arrow"/><path d="M1192 415 L1192 480 L1050 480" class="arrow"/>
+</svg>
